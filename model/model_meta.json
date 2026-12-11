@@ -1,0 +1,41 @@
+{
+  "feature_cols": [
+    "class",
+    "gender",
+    "age",
+    "attendance_pct",
+    "avg_exam_score",
+    "ever_failed",
+    "times_failed",
+    "financial_stress",
+    "distance_km",
+    "num_siblings",
+    "has_siblings",
+    "parents_alive_status",
+    "mother_edu_years"
+  ],
+  "target": "dropped_out",
+  "n_samples": 4000,
+  "test_accuracy": 0.7562,
+  "test_roc_auc": 0.8439,
+  "cv_roc_auc": 0.815,
+  "feature_importance": {
+    "attendance_pct": 0.2193,
+    "avg_exam_score": 0.2116,
+    "financial_stress": 0.0999,
+    "times_failed": 0.0917,
+    "distance_km": 0.0847,
+    "ever_failed": 0.0534,
+    "age": 0.0474,
+    "mother_edu_years": 0.0453,
+    "class": 0.0433,
+    "num_siblings": 0.0422,
+    "parents_alive_status": 0.0388,
+    "gender": 0.0163,
+    "has_siblings": 0.0061
+  },
+  "gender_encoding": {
+    "M": 1,
+    "F": 0
+  }
+}

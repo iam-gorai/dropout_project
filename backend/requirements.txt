@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+scikit-learn
+numpy
+pandas
+joblib
+easyocr
+opencv-python-headless
